@@ -1,8 +1,6 @@
-**Note: Profiling is not yet implemented for 1.15+**
+## I advise using [RegionScanner](https://github.com/RundownRhino/RegionScanner) to create the json in newer MC versions (1.12+)
 
-I advise using [RegionScanner](https://github.com/RundownRhino/RegionScanner) to create the json.
-
-**For 1.12 and below**
+**Instruction below are only for 1.12 and earlier**
 
 You can use /jer_profile [chunk amount] [all] to create a world-gen-scan.json that will get the distributions from a generated world so you don't have to guess. These features are quite advanced and only recommend for pack makers or experienced players. It also requires a game restart to start using newly profiled data.
 
